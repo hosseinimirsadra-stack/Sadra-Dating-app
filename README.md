@@ -8,3 +8,6 @@ A simple dating app built step by step to learn software engineering concepts.
 - Swipe on other profiles
 - Match when two people like each other
 - Chat with matches
+
+## Profile fields
+- Name, age, photos, bio
